@@ -244,7 +244,7 @@ body.theme-light .markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock {
   background: #ffffff;
   border-left: var(--nb-border);
   border-right: var(--nb-border);
-  padding-left: 20px !important;
+  padding-left: 20px;
 }
 body.theme-light .markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock-begin { border-top: var(--nb-border); border-radius: var(--nb-radius) var(--nb-radius) 0 0; padding-top: 8px; }
 body.theme-light .markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock-end { border-bottom: var(--nb-border); border-radius: 0 0 var(--nb-radius) var(--nb-radius); padding-bottom: 8px; box-shadow: 4px 4px 0 var(--nb-ink); }
@@ -254,7 +254,7 @@ body.theme-light .markdown-source-view.mod-cm6 .code-block-flair { color: var(--
 body.theme-light .markdown-rendered table,
 body.theme-light .table-wrapper table {
   background: #ffffff;
-  border-collapse: separate !important;
+  border-collapse: separate;
   border-spacing: 0;
   border: var(--nb-border);
   border-radius: var(--nb-radius);
@@ -269,13 +269,13 @@ body.theme-light .table-wrapper table :is(th,td):not(:last-child) { border-right
 body.theme-light .markdown-rendered table tbody tr:last-child td,
 body.theme-light .table-wrapper table tbody tr:last-child td { border-bottom: 0; }
 body.theme-light .markdown-rendered table thead th,
-body.theme-light .table-wrapper table thead th { background: var(--nb-orange) !important; color: var(--nb-ink); font-weight: 800; text-align: center !important; border-bottom: var(--nb-border); }
-body.theme-light .table-wrapper table th .table-cell-wrapper { font-weight: 800; text-align: center !important; }
+body.theme-light .table-wrapper table thead th { background: var(--nb-orange); color: var(--nb-ink); font-weight: 800; text-align: center; border-bottom: var(--nb-border); }
+body.theme-light .table-wrapper table th .table-cell-wrapper { font-weight: 800; text-align: center; }
 body.theme-light .markdown-rendered table tbody tr:nth-child(even),
 body.theme-light .table-wrapper table tbody tr:nth-child(even) { background: #f4efff; }
-body.theme-light .markdown-source-view.mod-cm6 .cm-table-widget table :is(th,td) { padding: 0 !important; }
+body.theme-light .markdown-source-view.mod-cm6 .cm-table-widget table :is(th,td) { padding: 0; }
 body.theme-light .markdown-source-view.mod-cm6 .cm-table-widget .table-cell-wrapper,
-body.theme-light .markdown-preview-view.markdown-rendered table :is(th,td) { padding: 10px 16px !important; line-height: 1.7 !important; }
+body.theme-light .markdown-preview-view.markdown-rendered table :is(th,td) { padding: 10px 16px; line-height: 1.7; }
 
 /* 標籤 = 藥丸貼紙，輪流換色 */
 body.theme-light a.tag,
@@ -352,7 +352,7 @@ body.theme-light :is(.menu-item,.suggestion-item).selected,
 body.theme-light .menu-item:hover { background: var(--nb-lime); color: var(--nb-ink); border-radius: 8px; }
 body.theme-light .vertical-tab-nav-item.is-active { background: var(--nb-purple); color: var(--nb-ink); border: 2px solid var(--nb-ink); border-radius: 10px; }
 
-/* 檔案列表：每個檔案前有一顆彩色圓點，選中的檔案變成萊姆綠藥丸 */
+/* 檔案列表：每個檔案前有一顆彩色圓點，依資料夾層級換顏色，選中的檔案變成萊姆綠藥丸 */
 body.theme-light .nav-folder-title { font-weight: 800; }
 body.theme-light .nav-file-title::before {
   content: "";
@@ -365,9 +365,9 @@ body.theme-light .nav-file-title::before {
   border-radius: 999px;
   background: var(--nb-orange);
 }
-body.theme-light .nav-file-title:nth-of-type(4n+2)::before { background: var(--nb-purple); }
-body.theme-light .nav-file-title:nth-of-type(4n+3)::before { background: var(--nb-pink); }
-body.theme-light .nav-file-title:nth-of-type(4n)::before { background: var(--nb-blue); }
+body.theme-light .nav-folder-children .nav-file-title::before { background: var(--nb-purple); }
+body.theme-light .nav-folder-children .nav-folder-children .nav-file-title::before { background: var(--nb-pink); }
+body.theme-light .nav-folder-children .nav-folder-children .nav-folder-children .nav-file-title::before { background: var(--nb-blue); }
 body.theme-light :is(.nav-file-title,.nav-folder-title,.tree-item-self) { border: 2px solid transparent; border-radius: 999px; }
 body.theme-light :is(.nav-file-title,.tree-item-self).is-active {
   background: var(--nb-lime);
@@ -416,20 +416,20 @@ body.theme-light ::-webkit-scrollbar-thumb:hover { background: var(--nb-purple);
 
 /* Bases 表格：儲存格裡的日期等輸入框拿掉黑框，跟一般文字一樣 */
 body.theme-light .bases-view[data-view-type='table'] .bases-td :is(input:not([type="checkbox"]), textarea, .metadata-input-text) {
-  background: transparent !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 /* Bases 表格：隔行換色（淡紫），滑過的那列變萊姆綠 */
 body.theme-light .bases-view[data-view-type='table'] .bases-tbody .bases-tr:nth-child(even),
 body.theme-light .bases-view[data-view-type='table'] .bases-tbody .bases-tr:nth-child(even) > .bases-td {
-  background-color: #efe8ff !important;
+  background-color: #efe8ff;
 }
 body.theme-light .bases-view[data-view-type='table'] .bases-tbody .bases-tr:hover,
 body.theme-light .bases-view[data-view-type='table'] .bases-tbody .bases-tr:hover > .bases-td {
-  background-color: #f2fcc4 !important;
+  background-color: #f2fcc4;
 }
 
 /* Bases 表格：橘色表頭 + 粗底線 */
@@ -473,7 +473,7 @@ body.theme-light .bases-view[data-view-type='kanban'] {
 /* 欄：一個狀態一個顏色。欄頭色帶和這一欄的卡片都用同一色（--lane-color） */
 body.theme-light .bases-view[data-view-type='kanban'] .bases-kanban-column {
   --lane-color: #ffb547;
-  background: var(--nb-lane) !important;
+  background: var(--nb-lane);
   border: 2.5px solid var(--nb-ink);
   border-radius: 16px;
   box-shadow: 4px 4px 0 var(--nb-ink);
@@ -502,7 +502,7 @@ body.theme-light .bases-view[data-view-type='kanban'] .bases-kanban-column-heade
 }
 body.theme-light .bases-view[data-view-type='kanban'] .bases-kanban-column-header,
 body.theme-light .bases-view[data-view-type='kanban'] .bases-kanban-column-header * {
-  color: var(--nb-ink) !important;
+  color: var(--nb-ink);
   font-family: var(--nb-display);
   font-weight: 900;
 }
@@ -511,7 +511,7 @@ body.theme-light .bases-view[data-view-type='kanban'] .bases-kanban-column-heade
 body.theme-light .bases-view[data-view-type='kanban'] .bases-kanban-card {
   background: var(--lane-color, #ffb547);
   color: var(--nb-ink);
-  border: 2.5px solid var(--nb-ink) !important;
+  border: 2.5px solid var(--nb-ink);
   border-radius: 14px;
   box-shadow: 4px 4px 0 var(--nb-ink);
   transition: translate .1s ease, box-shadow .1s ease;
@@ -837,7 +837,7 @@ body.theme-dark .markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock {
   background: var(--nb-card);
   border-left: var(--nb-border);
   border-right: var(--nb-border);
-  padding-left: 20px !important;
+  padding-left: 20px;
 }
 body.theme-dark .markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock-begin { border-top: var(--nb-border); border-radius: var(--nb-radius) var(--nb-radius) 0 0; padding-top: 8px; }
 body.theme-dark .markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock-end { border-bottom: var(--nb-border); border-radius: 0 0 var(--nb-radius) var(--nb-radius); padding-bottom: 8px; box-shadow: 4px 4px 0 var(--nb-shade); }
@@ -847,7 +847,7 @@ body.theme-dark .markdown-source-view.mod-cm6 .code-block-flair { color: var(--n
 body.theme-dark .markdown-rendered table,
 body.theme-dark .table-wrapper table {
   background: var(--nb-card);
-  border-collapse: separate !important;
+  border-collapse: separate;
   border-spacing: 0;
   border: var(--nb-border);
   border-radius: var(--nb-radius);
@@ -862,13 +862,13 @@ body.theme-dark .table-wrapper table :is(th,td):not(:last-child) { border-right:
 body.theme-dark .markdown-rendered table tbody tr:last-child td,
 body.theme-dark .table-wrapper table tbody tr:last-child td { border-bottom: 0; }
 body.theme-dark .markdown-rendered table thead th,
-body.theme-dark .table-wrapper table thead th { background: var(--nb-orange) !important; color: var(--nb-ink); font-weight: 800; text-align: center !important; border-bottom: var(--nb-border); }
-body.theme-dark .table-wrapper table th .table-cell-wrapper { font-weight: 800; text-align: center !important; }
+body.theme-dark .table-wrapper table thead th { background: var(--nb-orange); color: var(--nb-ink); font-weight: 800; text-align: center; border-bottom: var(--nb-border); }
+body.theme-dark .table-wrapper table th .table-cell-wrapper { font-weight: 800; text-align: center; }
 body.theme-dark .markdown-rendered table tbody tr:nth-child(even),
 body.theme-dark .table-wrapper table tbody tr:nth-child(even) { background: var(--nb-card-alt); }
-body.theme-dark .markdown-source-view.mod-cm6 .cm-table-widget table :is(th,td) { padding: 0 !important; }
+body.theme-dark .markdown-source-view.mod-cm6 .cm-table-widget table :is(th,td) { padding: 0; }
 body.theme-dark .markdown-source-view.mod-cm6 .cm-table-widget .table-cell-wrapper,
-body.theme-dark .markdown-preview-view.markdown-rendered table :is(th,td) { padding: 10px 16px !important; line-height: 1.7 !important; }
+body.theme-dark .markdown-preview-view.markdown-rendered table :is(th,td) { padding: 10px 16px; line-height: 1.7; }
 
 /* 標籤 = 藥丸貼紙，輪流換色 */
 body.theme-dark a.tag,
@@ -946,7 +946,7 @@ body.theme-dark :is(.menu-item,.suggestion-item).selected,
 body.theme-dark .menu-item:hover { background: var(--nb-lime); color: var(--nb-ink); border-radius: 8px; }
 body.theme-dark .vertical-tab-nav-item.is-active { background: var(--nb-purple); color: var(--nb-ink); border: 2px solid var(--nb-line); border-radius: 10px; }
 
-/* 檔案列表：每個檔案前有一顆彩色圓點，選中的檔案變成萊姆綠藥丸 */
+/* 檔案列表：每個檔案前有一顆彩色圓點，依資料夾層級換顏色，選中的檔案變成萊姆綠藥丸 */
 body.theme-dark .nav-folder-title { font-weight: 800; }
 body.theme-dark .nav-file-title::before {
   content: "";
@@ -959,9 +959,9 @@ body.theme-dark .nav-file-title::before {
   border-radius: 999px;
   background: var(--nb-orange);
 }
-body.theme-dark .nav-file-title:nth-of-type(4n+2)::before { background: var(--nb-purple); }
-body.theme-dark .nav-file-title:nth-of-type(4n+3)::before { background: var(--nb-pink); }
-body.theme-dark .nav-file-title:nth-of-type(4n)::before { background: var(--nb-blue); }
+body.theme-dark .nav-folder-children .nav-file-title::before { background: var(--nb-purple); }
+body.theme-dark .nav-folder-children .nav-folder-children .nav-file-title::before { background: var(--nb-pink); }
+body.theme-dark .nav-folder-children .nav-folder-children .nav-folder-children .nav-file-title::before { background: var(--nb-blue); }
 body.theme-dark :is(.nav-file-title,.nav-folder-title,.tree-item-self) { border: 2px solid transparent; border-radius: 999px; }
 body.theme-dark :is(.nav-file-title,.tree-item-self).is-active {
   background: var(--nb-lime);
@@ -1010,20 +1010,20 @@ body.theme-dark ::-webkit-scrollbar-thumb:hover { background: var(--nb-shade); b
 
 /* Bases 表格：儲存格裡的日期等輸入框拿掉粗框，跟一般文字一樣 */
 body.theme-dark .bases-view[data-view-type='table'] .bases-td :is(input:not([type="checkbox"]), textarea, .metadata-input-text) {
-  background: transparent !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 /* Bases 表格：隔行換色（深紫灰），滑過的那列變暗萊姆綠 */
 body.theme-dark .bases-view[data-view-type='table'] .bases-tbody .bases-tr:nth-child(even),
 body.theme-dark .bases-view[data-view-type='table'] .bases-tbody .bases-tr:nth-child(even) > .bases-td {
-  background-color: var(--nb-card-alt) !important;
+  background-color: var(--nb-card-alt);
 }
 body.theme-dark .bases-view[data-view-type='table'] .bases-tbody .bases-tr:hover,
 body.theme-dark .bases-view[data-view-type='table'] .bases-tbody .bases-tr:hover > .bases-td {
-  background-color: #383b2c !important;
+  background-color: #383b2c;
 }
 
 /* Bases 表格：橘色表頭 + 粗底線 */
@@ -1071,7 +1071,7 @@ body.theme-dark .bases-view[data-view-type='kanban'] {
 /* 欄：一個狀態一個顏色。欄頭色帶和這一欄的卡片框線都用同一色（--lane-color） */
 body.theme-dark .bases-view[data-view-type='kanban'] .bases-kanban-column {
   --lane-color: #d9a868;
-  background: var(--nb-lane) !important;
+  background: var(--nb-lane);
   border: 2.5px solid var(--nb-line);
   border-radius: 16px;
   box-shadow: 4px 4px 0 var(--nb-shade);
@@ -1100,7 +1100,7 @@ body.theme-dark .bases-view[data-view-type='kanban'] .bases-kanban-column-header
 }
 body.theme-dark .bases-view[data-view-type='kanban'] .bases-kanban-column-header,
 body.theme-dark .bases-view[data-view-type='kanban'] .bases-kanban-column-header * {
-  color: var(--nb-ink) !important;
+  color: var(--nb-ink);
   font-family: var(--nb-display);
   font-weight: 900;
 }
@@ -1110,7 +1110,7 @@ body.theme-dark .bases-view[data-view-type='kanban'] .bases-kanban-card {
   --card-shadow: color-mix(in srgb, var(--lane-color, #d9a868) 45%, #000);
   background: var(--nb-card);
   color: var(--nb-text);
-  border: 2.5px solid var(--lane-color, #d9a868) !important;
+  border: 2.5px solid var(--lane-color, #d9a868);
   border-radius: 14px;
   box-shadow: 4px 4px 0 var(--card-shadow);
   transition: translate .1s ease, box-shadow .1s ease;

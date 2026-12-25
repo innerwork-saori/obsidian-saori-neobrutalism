@@ -13,6 +13,7 @@ A neobrutalist theme for [Obsidian](https://obsidian.md): thick outlines, hard s
 - **Light mode**: cream paper, black outlines and bright pastel blocks.
 - **Dark mode**: purple-gray background, cream outlines and softer accent colors.
 - Callouts colored by type, sticker-style headings and tags, striped tables.
+- File markers in the sidebar change color with folder depth.
 - Styled Bases table and kanban views. Each kanban column gets its own color.
 
 ## 特色
@@ -20,6 +21,7 @@ A neobrutalist theme for [Obsidian](https://obsidian.md): thick outlines, hard s
 - **淺色模式**：奶油底、黑色粗框、明亮的粉彩色塊。
 - **深色模式**：帶紫的深灰底、奶油色框線、柔和的點綴色。
 - 依類型換色的 callout、貼紙風標題與標籤、橫列換色的表格。
+- 側欄的檔案圓點依資料夾層級換顏色。
 - Bases 表格與看板都有對應樣式，看板一欄一個顏色。
 
 ## Bases kanban
