@@ -914,6 +914,8 @@ body.theme-dark .dropdown {
 }
 body.theme-dark select:hover,
 body.theme-dark .dropdown:hover { background-color: var(--nb-yellow); color: var(--nb-ink); }
+/* 選項清單會繼承 select hover 時的深色字，這裡固定回亮字深底 */
+body.theme-dark select :is(option, optgroup) { background-color: var(--nb-card); color: var(--nb-text); }
 body.theme-dark :is(input[type="text"],input[type="search"],input[type="number"],input[type="email"],input[type="date"],textarea) {
   background: var(--nb-card);
   color: var(--nb-text);
