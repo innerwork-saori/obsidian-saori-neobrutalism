@@ -690,6 +690,9 @@ body.theme-dark .status-bar {
   --nav-collapse-icon-color: var(--nb-ink);
   --nav-tag-color-active: #3d3d3d;
 }
+/* 展開的搜尋結果標題、重新命名中的檔名：Obsidian 也用「選中」的字色，但底下沒有亮色塊，改回亮字 */
+body.theme-dark .search-result-file-title:not(.is-active),
+body.theme-dark .tree-item-self.is-being-renamed:not(.is-active) { --nav-item-color-active: var(--nb-text); }
 
 /* 側欄與分頁列 = 方格紙桌面 */
 body.theme-dark .workspace-split.mod-left-split .workspace-leaf-content,
